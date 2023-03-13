@@ -1,4 +1,4 @@
-In contact form add a hidden field called **your-lead-type** with GUID of the deal type enumeration that you want to use. You need to get the GUID from your eWay-CRM database.
+In contact form add a hidden field called **your-lead-type** with GUID of the deal type enum that you want to use. You need to get the GUID from your eWay-CRM database.
 
 ![image](https://user-images.githubusercontent.com/4289079/224708331-fef3063c-b775-4c48-af95-2d96e5f47a24.png)
 
